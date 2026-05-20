@@ -1,0 +1,26 @@
+# Python / IDE
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+
+# Competition data (download from Kaggle, do not commit)
+wsdm_data/
+data/
+input/
+*.parquet
+
+# Model weights & inference outputs
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+probs.npy
+submission.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
